@@ -1,0 +1,13 @@
+# Vivado junk and cache files to ignore
+*.jou
+*.log
+*.pb
+*.dcp
+*.bit
+*.vcd
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
